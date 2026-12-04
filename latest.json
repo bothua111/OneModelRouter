@@ -1,0 +1,141 @@
+{
+  "version": "0.0.15",
+  "notes": "OneModelRouter v0.0.15",
+  "url": "https://github.com/bothua111/OneModelRouter/releases/tag/v0.0.15",
+  "tag": "v0.0.15",
+  "publishedAt": "2026-12-04T07:06:31.360Z",
+  "platforms": {
+    "linux-deb-x64": {
+      "kind": "deb",
+      "arch": "x64",
+      "file": "OneModelRouter-0.0.15-amd64.deb",
+      "size": 100243576,
+      "sha256": "bd390c32682ca4e229455739f5bd42d731da4d205d547dc53847d9dfef095185",
+      "sha512": "6ea06f6d014e600afdc5b0d70f7b90e5c4cc295cf97bcffa1147d2bf835d69cc481bb53e753592a6614bcc417b626ce987b5b4fdba60948d33bf82a94fff6e39",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.15/OneModelRouter-0.0.15-amd64.deb",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-0.0.15-amd64.deb"
+    },
+    "linux-appimage-arm64": {
+      "kind": "appimage",
+      "arch": "arm64",
+      "file": "OneModelRouter-0.0.15-arm64.AppImage",
+      "size": 94353786,
+      "sha256": "8ad048c104d03fe775a07a5cf42654c6d695ff167f3928ead4006f990ef3fc4d",
+      "sha512": "cc13d4274280fe33606471daaaecb7829db5f8bbf402a99daf6f3cabd5c541d325e235665d413c19144ed0b6447ff346b25ec97b68432e6923cf75d895e561d8",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.15/OneModelRouter-0.0.15-arm64.AppImage",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-0.0.15-arm64.AppImage"
+    },
+    "linux-deb-arm64": {
+      "kind": "deb",
+      "arch": "arm64",
+      "file": "OneModelRouter-0.0.15-arm64.deb",
+      "size": 95218092,
+      "sha256": "839058d00b40eefa41a25de6d54fc9483848a00081d644a89979da9aed9d962c",
+      "sha512": "ee2bd6eefc56110bd89d064bf382442db0d6cefe553cdb4791cc90c711d2774bf2045bf8bbaa00ff458f685ac2c62585148d25d70dcfc2684900bd040579b6e8",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.15/OneModelRouter-0.0.15-arm64.deb",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-0.0.15-arm64.deb"
+    },
+    "macos-arm64": {
+      "kind": "dmg",
+      "arch": "arm64",
+      "file": "OneModelRouter-0.0.15-arm64.dmg",
+      "size": 100860125,
+      "sha256": "d8b92cab475b725a4c0101fb996c9e495a72511a59581f96bec6ed2ce4747fc0",
+      "sha512": "81ef3774c7ea08bfd29895808a9b9ba3e965687acac6f692b1683052a3bf5f7efcba4fe90ed5637a47958b1144ab7d269bd8b6d205ce0eb947c9a9f17c1d8738",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.15/OneModelRouter-0.0.15-arm64.dmg",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-0.0.15-arm64.dmg"
+    },
+    "macos-arm64-zip": {
+      "kind": "zip",
+      "arch": "arm64",
+      "file": "OneModelRouter-0.0.15-arm64.zip",
+      "size": 109650684,
+      "sha256": "09dffdd34d1fbfb1049c243c99d56a0d0f57ba3395dc94a7ce7b3d27a08c3bb5",
+      "sha512": "c38acd357f51381434deed8ca594353a4aeed11c81f6d82fbbf8c3b5428126719a9fdcbc1f901cf21c86ff58a506c6d7ba1f19dde60beda84ca97571fe72f3d9",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.15/OneModelRouter-0.0.15-arm64.zip",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-0.0.15-arm64.zip"
+    },
+    "macos-x64": {
+      "kind": "dmg",
+      "arch": "x64",
+      "file": "OneModelRouter-0.0.15-x64.dmg",
+      "size": 110942691,
+      "sha256": "2790d8bfeb7765ed8aa49024773bead33c0d1d64846e6bae41fc16671b567bd3",
+      "sha512": "52f926a4b27e0caae102009ff6747d3225b2f8dfc42b483978db4319c692e3fa9eacb27b4622b00c6e60e12d5939b0fa701c048bb3c0bd51dc870255d9e9b0b2",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.15/OneModelRouter-0.0.15-x64.dmg",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-0.0.15-x64.dmg"
+    },
+    "macos-x64-zip": {
+      "kind": "zip",
+      "arch": "x64",
+      "file": "OneModelRouter-0.0.15-x64.zip",
+      "size": 120967656,
+      "sha256": "723169eb980b7fb075dccf67b04d59ad999b070e34a5f07101976a7cd24af440",
+      "sha512": "e2a0caa340ba3b9b14180cf8ce0f91446bd33e8b12a4264479972fcf48c66bcff500b95ee692f8e5befbd6e5af148ee51a31adea3a040e75e31d80f7ae32489e",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.15/OneModelRouter-0.0.15-x64.zip",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-0.0.15-x64.zip"
+    },
+    "linux-appimage-x64": {
+      "kind": "appimage",
+      "arch": "x64",
+      "file": "OneModelRouter-0.0.15-x86_64.AppImage",
+      "size": 99863914,
+      "sha256": "809d78361057c15777e33f0162c2fd35d44c1cb3fd2fd027aba0180d10d712f4",
+      "sha512": "456c73bc46e008587faebc04a8f51bfe1204c3a0138e2a6b2f0538ad1bb1eee9633c33a42b8058ffe14437a652910d58a4d67a22eb8342c12465d9cefd374b62",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.15/OneModelRouter-0.0.15-x86_64.AppImage",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-0.0.15-x86_64.AppImage"
+    },
+    "linux-rpm-x64": {
+      "kind": "rpm",
+      "arch": "x64",
+      "file": "OneModelRouter-0.0.15-x86_64.rpm",
+      "size": 89049112,
+      "sha256": "cd75983384f0c3ed9646d76ea981f19db0f3bf702f51a4e9e0805f2040bafe43",
+      "sha512": "8efa8db7478770ad92bd1d92d91191125e336048d38ab0fc71e84f1da315aff0184f27ade7b997d2c8b56d9679ec6d4b182e50eecc6e319e157bfe31f17ed374",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.15/OneModelRouter-0.0.15-x86_64.rpm",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-0.0.15-x86_64.rpm"
+    },
+    "windows-arm64": {
+      "kind": "setup",
+      "arch": "arm64",
+      "file": "OneModelRouter-Setup-0.0.15-arm64.exe",
+      "size": 74439561,
+      "sha256": "43ee8a6bd086e665a87fb79593031e759cdf71ba3ece7f50f87bc593971c75ce",
+      "sha512": "cd0a6244893af74cb4c3b7ef544d8ed702b811fa92f4e37d2112339135070e6d410dac084bd6f1185c56dc55275f17189e00050fadb77bce9f3e88eaa2f5363a",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.15/OneModelRouter-Setup-0.0.15-arm64.exe",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-Setup-0.0.15-arm64.exe"
+    },
+    "windows-x64": {
+      "kind": "setup",
+      "arch": "x64",
+      "file": "OneModelRouter-Setup-0.0.15-x64.exe",
+      "size": 84008353,
+      "sha256": "f188f17647c7d09f7bf4b85e1a30c6cd90a4932950953a55a7242d7d93ffb168",
+      "sha512": "a56c7e14a1458abf6691c91ed6d1073b9d1682c238b0b20f6d07ed29795cedd860a9f748aceb09e3429caaf0578717d7da7cf9f98f8112a1239126a26cddf371",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.15/OneModelRouter-Setup-0.0.15-x64.exe",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-Setup-0.0.15-x64.exe"
+    },
+    "windows": {
+      "kind": "setup",
+      "arch": "x64",
+      "file": "OneModelRouter-Setup-0.0.15-x64.exe",
+      "size": 84008353,
+      "sha256": "f188f17647c7d09f7bf4b85e1a30c6cd90a4932950953a55a7242d7d93ffb168",
+      "sha512": "a56c7e14a1458abf6691c91ed6d1073b9d1682c238b0b20f6d07ed29795cedd860a9f748aceb09e3429caaf0578717d7da7cf9f98f8112a1239126a26cddf371",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.15/OneModelRouter-Setup-0.0.15-x64.exe",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-Setup-0.0.15-x64.exe"
+    }
+  },
+  "gitee": {
+    "url": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-Setup-0.0.15-x64.exe",
+    "size": 84008353,
+    "sha512": "a56c7e14a1458abf6691c91ed6d1073b9d1682c238b0b20f6d07ed29795cedd860a9f748aceb09e3429caaf0578717d7da7cf9f98f8112a1239126a26cddf371"
+  },
+  "assets": {
+    "OneModelRouter-Setup-0.0.15-x64.exe": {
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.15/OneModelRouter-Setup-0.0.15-x64.exe",
+      "size": 84008353,
+      "sha512": "a56c7e14a1458abf6691c91ed6d1073b9d1682c238b0b20f6d07ed29795cedd860a9f748aceb09e3429caaf0578717d7da7cf9f98f8112a1239126a26cddf371"
+    }
+  }
+}
