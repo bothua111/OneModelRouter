@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>一模路通 • 和你实现 token 自由</title>
+<meta name="description" content="把散落在各家的免费 / 自有大模型通道聚合成一个 OpenAI 兼容接口，装在自己电脑上运行，一个地址接给所有 AI 工具。">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="components.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head" id="siteHead">
+  <div class="wrap head-in">
+    <a class="brand" href="#top" aria-label="一模路通 OneModelRouter 首页">
+      <img class="mark" src="logo.png" alt="一模路通" width="256" height="256">
+      <span class="brand-txt"><b>一模路通</b><i>OneModelRouter</i></span>
+    </a>
+    <nav class="nav" aria-label="页面区块">
+      <a href="#features">产品能力</a>
+      <a href="#cases">使用场景</a>
+      <a href="#demo">路由演练</a>
+      <a href="#channels">支持渠道</a>
+      <a href="#install">下载安装</a>
+      <a href="#ai-install">AI 自动安装</a>
+      <a href="#update">升级</a>
+      <a href="#contact">交流</a>
+      <a href="#notice">声明</a>
+    </nav>
+    <a class="btn btn-sm btn-ghost" href="#install">开始使用</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navWrap">菜单</button>
+  </div>
+  <div class="head-line" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <svg class="fork-bg" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="none" stroke="rgba(75,99,230,.55)" stroke-width="2">
+      <path d="M600 120 V300 M600 300 C600 380 460 400 320 460 M600 300 V520"/>
+      <path d="M120 80 V220 M120 220 C120 300 40 320 -20 360 M120 220 C120 300 200 320 260 360"/>
+      <path d="M1080 80 V220 M1080 220 C1080 300 1000 320 940 360 M1080 220 C1080 300 1160 320 1220 360"/>
+    </g>
+    <g fill="none" stroke="rgba(22,184,119,.55)" stroke-width="2">
+      <path d="M600 300 C600 380 740 400 880 460"/>
+    </g>
+    <g><circle cx="320" cy="460" r="6" fill="rgba(75,99,230,.6)"/><circle cx="880" cy="460" r="6" fill="rgba(22,184,119,.6)"/><circle cx="600" cy="520" r="6" fill="rgba(75,99,230,.6)"/></g>
+  </svg>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="hero-id">
+        <img class="hero-mark" src="logo.png" alt="一模路通 OneModelRouter" width="256" height="256">
+        <p class="eyebrow"><span class="hl">一模路通</span>，和你实现 <strong>token 自由</strong></p>
+      </div>
+      <h1>各家免费模型，<br>收成一个 <em>OpenAI</em> 接口。</h1>
+      <p class="sub mono">ONE&nbsp;MODEL&nbsp;·&nbsp;ROUTER</p>
+      <p class="lede">
+        
+一模路通把散落在 20 多家平台的免费 / 额度通道，聚合成你自己机器上的一个网关。 TRAE、WorkBuddy、Qoder 只需指向同一个地址； 渠道限流、报错、额度用光时，模型组自动换下一个模型、换下一个账号继续跑。
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" id="dlHero" href="#install" data-latest>下载最新版</a>
+        <a class="btn btn-ghost" href="#ai-install">让 AI 帮我自动安装 →</a>
+        <button class="btn btn-ghost" id="openDemo" type="button">看一次路由演练</button>
+      </div>
+      <p class="micro mono">WINDOWS · MACOS · LINUX · 开箱即用 · 仅供个人学习</p>
+      <dl class="hero-meta">
+        <div><dt>网关地址</dt><dd class="mono">127.0.0.1:18682/v1</dd></div>
+        <div><dt>管理面板</dt><dd class="mono">127.0.0.1:18681/admin</dd></div>
+        <div><dt>运行形态</dt><dd>桌面 / CLI / Web</dd></div>
+      </dl>
+    </div>
+
+    <div class="mock" aria-label="管理面板界面示意（演示数据）">
+      <div class="mock-bar">
+        <span class="lamp" aria-hidden="true"></span><span class="lamp" aria-hidden="true"></span><span class="lamp" aria-hidden="true"></span>
+        <span class="mono mock-url">127.0.0.1:18681/admin</span>
+        <span class="tag tag-demo">演示数据</span>
+      </div>
+      <div class="mock-body">
+        <div class="mock-side" role="tablist" aria-label="面板页签示意" aria-orientation="vertical">
+          <button role="tab" id="tab-ov" aria-controls="pane-mock" aria-selected="true" data-mock="overview">总览</button>
+          <button role="tab" id="tab-nk" aria-controls="pane-mock" aria-selected="false" data-mock="nokey">免密渠道</button>
+          <button role="tab" id="tab-pr" aria-controls="pane-mock" aria-selected="false" data-mock="providers">免费渠道</button>
+          <button role="tab" id="tab-ch" aria-controls="pane-mock" aria-selected="false" data-mock="channels">转发渠道</button>
+          <button role="tab" id="tab-gr" aria-controls="pane-mock" aria-selected="false" data-mock="groups">模型组</button>
+          <button role="tab" id="tab-set" aria-controls="pane-mock" aria-selected="false" data-mock="settings">设置</button>
+        </div>
+        <div class="mock-main" id="pane-mock" role="tabpanel" aria-labelledby="tab-ov" tabindex="0">
+          <div class="mock-head">
+            <h2 id="mockTitle">总览</h2>
+            <p id="mockNote">网关在线，模型组正在轮询。</p>
+          </div>
+          <div id="mockContent"></div>
+        </div>
+      </div>
+      <div class="mock-trace">
+        <div class="trace-head">
+          <h3>请求追踪</h3>
+          <div class="seg" role="group" aria-label="选择一个示例请求">
+            <button type="button" data-scene="agent" aria-pressed="true">编码 Agent 长任务</button>
+            <button type="button" data-scene="chat" aria-pressed="false">普通问答补全</button>
+            <button type="button" data-scene="list" aria-pressed="false">只列模型清单</button>
+          </div>
+        </div>
+        <ol class="steps" id="heroSteps" aria-live="polite"></ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="features">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kicker">产品能力</p>
+      <h2 class="nowrap">一个入口，替你把渠道的事办完</h2>
+    </header>
+    <div class="grid grid-3">
+      <article class="card"><h3>统一网关</h3><p>OpenAI 兼容 <code class="mono">/v1</code>：<code class="mono">chat/completions</code> 与 <code class="mono">models</code> 一套端点，一个 baseURL 接给所有工具。</p></article>
+      <article class="card"><h3>免费渠道聚合</h3><p>免密池、内置免费目录（AMD / SenseNova / OpenRouter）和需登录的转发渠道（TRAE、Cline、Qoder、Kimi）集中管理，面板勾选启用。</p></article>
+      <article class="card"><h3>模型组轮询</h3><p>把可用模型编成一组按序轮询，限流、报错、超时自动转移到组内下一个模型。</p></article>
+      <article class="card"><h3>多账号池</h3><p>同一渠道放多个账号，失败自动换号重试；长任务不会因为一个账号被风控就中断。</p></article>
+      <article class="card"><h3>积分自动领取</h3><p>按计划领取各渠道的每日积分 / Token 额度，不用每天手动点一遍。</p></article>
+      <article class="card"><h3>只在本机</h3><p>凭据加密后存在本地数据目录，配置与日志都不出机器，管理面板默认只监听 <code class="mono">127.0.0.1</code>。桌面 / CLI / Docker 共用同一份数据。</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="cases">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kicker">使用场景</p>
+      <h2>它替你解决以下 6 个问题</h2>
+    </header>
+    <div class="grid grid-3">
+      <article class="case"><span class="num mono">01</span><h3>账单费用扛不住？</h3><p>把各家的免费 / 额度通道聚成一个本机网关，日常调用优先走免费池，付费额度只作兜底。</p></article>
+      <article class="case"><span class="num mono">02</span><h3>月底积分不够用？</h3><p>自动签到按日领取各渠道积分 / Token 额度；某个渠道额度用光，模型组自动跳到组内下一个。</p></article>
+      <article class="case"><span class="num mono">03</span><h3>高峰期还在排队？</h3><p>遇到限流、排队（429）直接故障转移——换组内下一个渠道，或换同渠道的下一个 key 槽继续跑。</p></article>
+      <article class="case"><span class="num mono">04</span><h3>每天切换各个工具领积分？</h3><p>定时签到替你把各平台额度领回来，不用每天逐个打开各家客户端手动点一遍。</p></article>
+      <article class="case"><span class="num mono">05</span><h3>在各个 agent 中反复配置模型？</h3><p>所有工具指向同一个 baseURL 和 key，各家agent 只需配置一次。</p></article>
+      <article class="case"><span class="num mono">06</span><h3>模型拥挤不稳定任务失败？</h3><p>多模型编成一组轮询、多账号 / 多 key 槽轮换，失败自动重试转移，长任务不因单点故障中断。</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="demo">
+  <div class="wrap demo-grid">
+    <div>
+      <header class="sec-head left">
+        <p class="kicker">路由演练</p>
+        <h2>挑一个场景，看网关怎么选路</h2>
+      </header>
+      <p class="sec-note">
+        这里跑的是<strong>浏览器里的本地模拟</strong>：按你给的场景和故障，套用真实的轮询规则，推演出这次请求会怎么落地。
+        不会发出任何网络请求；真实延迟与可用额度取决于你的账号和上游。
+      </p>
+      <form class="ctrl" id="sandboxForm">
+        <div class="field">
+          <label for="selScene">请求场景</label>
+          <select id="selScene">
+            <option value="agent">编码 Agent 发起多轮长任务</option>
+            <option value="chat">普通问答补全</option>
+            <option value="list">客户端启动时拉模型清单</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="selFault">注入故障</label>
+          <select id="selFault">
+            <option value="none">无故障</option>
+            <option value="429">首选渠道被限流（429）</option>
+            <option value="quota">首选渠道额度用光</option>
+            <option value="expire">首选账号令牌过期</option>
+            <option value="timeout">首选渠道超时</option>
+          </select>
+        </div>
+        <button class="btn btn-primary" type="submit">发送这次请求</button>
+      </form>
+    </div>
+    <div class="sandbox">
+      <div class="sandbox-head">
+        <h3>推演结果</h3>
+        <span class="status" id="sandboxStatus" aria-live="polite">待发送</span>
+      </div>
+      <ol class="steps" id="runSteps"></ol>
+      <div class="verdict" id="verdict" hidden></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="channels">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kicker">支持渠道</p>
+      <h2 class="nowrap">渠道分三类，接入方式各不相同</h2>
+    </header>
+    <div class="ch-tools">
+      <div class="field inline">
+        <label for="chSearch">按名称筛选</label>
+        <input id="chSearch" type="search" placeholder="例如 Kimi、Gemini、WorkBuddy" autocomplete="off">
+      </div>
+      <p class="ch-count" id="chCount" aria-live="polite"></p>
+    </div>
+    <div id="chGroups" class="ch-groups"></div>
+    <p class="empty" id="chEmpty" hidden>没有匹配的渠道。可搜：TRAE、Cline、Qoder、Kimi、Gemini、Comate、MiMo。</p>
+    <p class="sec-note ch-note">清单随版本变化，以本机面板里的实际状态和最近错误为准。</p>
+  </div>
+</section>
+
+<section class="band" id="install">
+  <div class="wrap install-grid">
+    <div>
+      <header class="sec-head left">
+        <p class="kicker">下载安装</p>
+        <h2>选一种方式装上</h2>
+      </header>
+      <p class="sec-note" id="osHint">正在识别你的系统…</p>
+      <div class="seg wide" role="group" aria-label="选择安装方式" id="installTabs">
+        <button type="button" data-os="win" aria-pressed="true">Windows</button>
+        <button type="button" data-os="mac" aria-pressed="false">macOS</button>
+        <button type="button" data-os="linux" aria-pressed="false">Linux</button>
+        <button type="button" data-os="npm" aria-pressed="false">npm</button>
+      </div>      <div id="dlCards" class="dl-cards" role="list" aria-label="按系统下载安装包"></div>
+      <div id="installBody"></div>
+      <p class="sec-note">
+        网络不好时，一行脚本会自动回退到备用源，校验 sha256 后再安装。
+        也可查看 <a href="https://github.com/bothua111/OneModelRouter/releases/latest" target="_blank" rel="noopener">Releases</a>
+        或 <a href="https://gitee.com/laojiaogroup/OneModelRouter/releases" target="_blank" rel="noopener">Gitee</a> 上的全部版本。
+      </p>
+    </div>
+    <div class="quick">
+      <h3>装好之后四步</h3>
+      <ol class="ordered">
+        <li><span>启动后打开管理面板 <code class="mono">127.0.0.1:18681/admin</code>。</span></li>
+        <li><span>在「免费渠道」注册并填入 apiKey，勾选要用的模型；转发渠道按提示扫码登录。</span></li>
+        <li><span>在「模型组」把可用模型编成一组，启用轮询与故障切换。</span></li>
+        <li><span>把工具的 API 地址指向网关，用 <code class="mono">/v1/models</code> 验证。</span></li>
+      </ol>
+      <h3>接给工具的配置</h3>
+      <pre class="code mono" id="cfgSnip"></pre>
+      <p class="key-note">工具里这一栏填什么都行；你各渠道的真实凭据只写进本机数据目录并加密存储，不会随请求外发。</p>
+      <pre class="code mono" id="verifyOut"></pre>
+      <button class="btn btn-sm btn-ghost" type="button" id="copyVerify" data-copy-target="verifyOut">复制验证命令</button>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="ai-install">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kicker">AI 自动安装</p>
+      <h2>让 AI 替你装好</h2>
+    </header>
+    <p class="sec-note">
+      复制下面这段提示词，交给任意支持终端操作的 agent 工具，它会按步骤下载、安装并启动，
+      遇到端口占用或启动失败会把日志报错回传给你。
+    </p>
+    <div class="prompt-head">
+      <h3 id="promptTitle">通用安装提示词</h3>
+      <button class="btn btn-sm btn-ghost" type="button" id="copyPrompt2">复制提示词</button>
+    </div>
+    <pre class="code mono prompt" id="promptBox2"></pre>
+    <p class="sec-note">提示词为通用版本，覆盖 Windows / macOS / Linux，AI 会按当前系统选择对应安装包；切换上方安装方式不会改变它。</p>
+  </div>
+</section>
+
+<section class="band" id="update">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="kicker">升级</p>
+      <h2>装好之后怎么更新</h2>
+    </header>
+    <div class="grid grid-2 up-grid">
+      <article class="card up">
+        <h3>桌面端 · 内置自更新</h3>
+        <p>管理面板右上角「升级」按钮直接更新，不用重装。升级源顺序为 TRAE 站点 → githubusercontent → Gitee raw → GitHub Release → 加速镜像，并行探测取「版本最高且可达」的一份，避免首选源缓存陈旧导致漏升级。</p>
+        <pre class="code mono" id="upFeed">TRAE 站点 → githubusercontent → Gitee raw → GitHub Release → 加速镜像</pre>
+      </article>
+      <article class="card up">
+        <h3>Windows 包管理器</h3>
+        <p>用 winget 装的，一条命令升级到最新版。</p>
+        <pre class="code mono" id="upWinget">winget upgrade OneModelRouter.OneModelRouter</pre>
+        <button class="btn btn-sm btn-ghost" type="button" data-copy-target="upWinget">复制命令</button>
+      </article>
+      <article class="card up">
+        <h3>npm</h3>
+        <p>优先按当前系统装对应安装包，失败自动回退 npm 全局升级；升级完自动重启服务并打印登录地址。只想检查不升级就加 <code class="mono">--check</code>。</p>
+        <pre class="code mono" id="upNpm">omr update
+omr update --check</pre>
+        <button class="btn btn-sm btn-ghost" type="button" data-copy-target="upNpm">复制命令</button>
+      </article>
+      <article class="card up">
+        <h3>让 AI 帮你升级</h3>
+        <p>把这段话丢给 AI 工具，它会检查版本、拉取安装包并完成替换；装的是 .zip / .AppImage 时提示它先退出旧进程。</p>
+        <pre class="code mono" id="upPrompt">请帮我把本机的「一模路通 OneModelRouter」安装官网渠道`https://one-model-router.traesite.cn/`升级到最新版；升级完成后重启服务并打开 http://127.0.0.1:18681/admin 确认正常。</pre>
+        <button class="btn btn-sm btn-ghost" type="button" data-copy-target="upPrompt">复制提示词</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-copy">
+      <p class="kicker">交流</p>
+      <h2><span class="hl">一模路通</span>，和你一起实现 <strong>token 自由</strong>。</h2>
+      <p class="contact-lead">
+        关注公众号掌握最新动态，扫码进群交流全网免费模型渠道；群满可加个人微信。
+      </p>
+      <ul class="ticks">
+        <li>公众号：更新日志、新渠道接入、版本发布节奏。</li>
+        <li>微信群：日常踩坑互问、额度与渠道可用性同步。</li>
+        <li>群满加微信：加个人微信进下一群。</li>
+      </ul>
+    </div>
+    <div class="qr-grid">
+      <figure class="qr">
+        <img src="qr/qr-1.png" alt="微信公众号二维码" loading="lazy">
+        <figcaption><b>微信公众号</b><span>掌握最新动态</span></figcaption>
+      </figure>
+      <figure class="qr">
+        <img src="qr/qr-2.png" alt="微信交流群二维码" loading="lazy">
+        <figcaption><b>微信交流群</b><span>交流免费模型渠道</span></figcaption>
+      </figure>
+      <figure class="qr">
+        <img src="qr/qr-3.png" alt="个人微信二维码" loading="lazy">
+        <figcaption><b>个人微信</b><span>群满加我</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="notice">
+  <div class="wrap notice-grid">
+    <div>
+      <header class="sec-head left"><p class="kicker">重要声明</p><h2>请先读完这段</h2></header>
+      <p class="sec-note">本项目仅供个人学习与技术研究使用，请勿用于商业用途或任何违法违规场景。</p>
+      <ul class="ticks">
+        <li class="alert">转发渠道务必使用小号 / 备用账号，切勿使用主力账号，避免被平台风控。</li>
+        <li>请控制调用频率，不要高频、批量或商业化滥用。</li>
+        <li>请自行遵守各模型平台的服务条款与当地法律法规；因使用本工具产生的账号风控、额度变化或第三方服务问题，由使用者自行承担，项目作者不承担任何责任。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<section class="band alt" id="faq">
+  <div class="wrap faq-grid">
+    <div>
+      <header class="sec-head left"><p class="kicker">常见问题</p><h2>几个高频问题</h2></header>
+      <p class="sec-note">装不上、连不上、报错了，先看这里。</p>
+    </div>
+    <div class="faq">
+      <details><summary>网关起来了但调用报错？</summary><p>先用 <code class="mono">curl 127.0.0.1:18682/v1/models</code> 看模型列表是否为空。为空通常是渠道未启用或令牌过期，到面板「免费渠道」页看该渠道状态与最近错误。</p></details>
+      <details><summary>端口被占用怎么办？</summary><p>启动时加 <code class="mono">--port 19000 --admin-port 19001</code>，或设置环境变量 <code class="mono">OMR_GATEWAY_PORT</code> / <code class="mono">OMR_ADMIN_PORT</code>。</p></details>
+      <details><summary>数据存在哪，想迁移？</summary><p>整个数据目录（默认 <code class="mono">~/.OneModelRouter/data</code>）复制走即可，内含加密凭据请注意保管。也可用 <code class="mono">OMR_DATA_DIR</code> 指到别处。</p></details>
+      <details><summary>为什么管理面板不鉴权？</summary><p>面板能看到模型凭据，所以管理端口刻意只监听回环地址。需要远程访问请自行加反向代理并配置鉴权。</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <img class="mark" src="logo.png" alt="一模路通" width="256" height="256">
+      <p>一模路通 OneModelRouter<br><span>本地模型路由网关 · 免费渠道聚合</span></p>
+    </div>
+    <nav class="foot-nav" aria-label="外部链接">
+      <a href="https://github.com/bothua111/OneModelRouter" target="_blank" rel="noopener">GitHub 源码</a>
+      <a href="https://github.com/bothua111/OneModelRouter/releases/latest" target="_blank" rel="noopener">下载 Releases</a>
+      <a href="https://gitee.com/laojiaogroup/OneModelRouter" target="_blank" rel="noopener">Gitee 镜像</a>
+      <a href="#top">回到顶部</a>
+    </nav>
+  </div>
+</footer>
+
+<dialog id="demoDlg" aria-labelledby="dlgTitle">
+  <div class="dlg-head">
+    <div>
+      <h2 id="dlgTitle">交互演示：一次请求怎么被路由</h2>
+      <p>本地演示数据，逐步播放一次编码 Agent 请求的选路过程。</p>
+    </div>
+    <button class="icon-btn" id="closeDemo" type="button" aria-label="关闭演示">关闭</button>
+  </div>
+  <div class="dlg-body">
+    <ol class="steps" id="dlgSteps"></ol>
+    <p class="dlg-note" id="dlgNote"></p>
+  </div>
+  <div class="dlg-foot">
+    <button class="btn btn-ghost btn-sm" type="button" id="playDemo">播放</button>
+    <button class="btn btn-ghost btn-sm" type="button" id="resetDemo">重来</button>
+    <a class="btn btn-primary btn-sm" href="#demo" id="dlgGo">去路由演练</a>
+  </div>
+</dialog>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

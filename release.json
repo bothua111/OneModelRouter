@@ -1,0 +1,103 @@
+{
+  "version": "0.0.17",
+  "publishedAt": "2026-12-11T08:25:25.939Z",
+  "url": "https://github.com/bothua111/OneModelRouter/releases/tag/v0.0.17",
+  "platforms": {
+    "linux-deb-x64": {
+      "file": "OneModelRouter-0.0.17-amd64.deb",
+      "arch": "x64",
+      "size": 100213808,
+      "sha256": "403f313a4309fd5fc8341365e62da406cf1e35e4889d3c2120546b5cbdf49489",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.17/OneModelRouter-0.0.17-amd64.deb",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-0.0.17-amd64.deb"
+    },
+    "linux-appimage-arm64": {
+      "file": "OneModelRouter-0.0.17-arm64.AppImage",
+      "arch": "arm64",
+      "size": 94361949,
+      "sha256": "ab8985cae4dd519fdc7c41db738a12cf3990afbcd354f4660e82c0a94ef64d4b",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.17/OneModelRouter-0.0.17-arm64.AppImage",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-0.0.17-arm64.AppImage"
+    },
+    "linux-deb-arm64": {
+      "file": "OneModelRouter-0.0.17-arm64.deb",
+      "arch": "arm64",
+      "size": 95231068,
+      "sha256": "a3c48df1bd6e6143b9b978b748407693cc92ae8fbc38ba1f30fed85b936686c3",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.17/OneModelRouter-0.0.17-arm64.deb",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-0.0.17-arm64.deb"
+    },
+    "macos-arm64": {
+      "file": "OneModelRouter-0.0.17-arm64.dmg",
+      "arch": "arm64",
+      "size": 100888479,
+      "sha256": "b9e9211ea0a0956392cfe60af44cfd3eef8279fa74a1d9d2c89ad1d0c7addfad",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.17/OneModelRouter-0.0.17-arm64.dmg",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-0.0.17-arm64.dmg"
+    },
+    "macos-arm64-zip": {
+      "file": "OneModelRouter-0.0.17-arm64.zip",
+      "arch": "arm64",
+      "size": 109670544,
+      "sha256": "5448195777dc1550a772854735c9303d13190e82736babfdee912cec77c1467b",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.17/OneModelRouter-0.0.17-arm64.zip",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-0.0.17-arm64.zip"
+    },
+    "macos-x64": {
+      "file": "OneModelRouter-0.0.17-x64.dmg",
+      "arch": "x64",
+      "size": 110872757,
+      "sha256": "d53a67f8c2911318976b4f871b598e63d2dc4bcbd807517024161c608a34041a",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.17/OneModelRouter-0.0.17-x64.dmg",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-0.0.17-x64.dmg"
+    },
+    "macos-x64-zip": {
+      "file": "OneModelRouter-0.0.17-x64.zip",
+      "arch": "x64",
+      "size": 120987529,
+      "sha256": "185f33314fa26ff67f265ec5a91653d078f6d9b75ebd619e4e70642a7c7db57a",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.17/OneModelRouter-0.0.17-x64.zip",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-0.0.17-x64.zip"
+    },
+    "linux-appimage-x64": {
+      "file": "OneModelRouter-0.0.17-x86_64.AppImage",
+      "arch": "x64",
+      "size": 99872097,
+      "sha256": "f2413d0ad6815b841f214a0bb1b295add3b29bc30ac5fda15d341ba21f206fdf",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.17/OneModelRouter-0.0.17-x86_64.AppImage",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-0.0.17-x86_64.AppImage"
+    },
+    "linux-rpm-x64": {
+      "file": "OneModelRouter-0.0.17-x86_64.rpm",
+      "arch": "x64",
+      "size": 89059336,
+      "sha256": "134dcd41759a8e6016b46d94a1aa02298089d51e512f944d5e3921137086e340",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.17/OneModelRouter-0.0.17-x86_64.rpm",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-0.0.17-x86_64.rpm"
+    },
+    "windows-arm64": {
+      "file": "OneModelRouter-Setup-0.0.17-arm64.exe",
+      "arch": "arm64",
+      "size": 74448310,
+      "sha256": "5408eeb7b2285edf94f5eee39a662c4ac2922a5ba1d48c36780d4fc27a66ce35",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.17/OneModelRouter-Setup-0.0.17-arm64.exe",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-Setup-0.0.17-arm64.exe"
+    },
+    "windows-x64": {
+      "file": "OneModelRouter-Setup-0.0.17-x64.exe",
+      "arch": "x64",
+      "size": 84016588,
+      "sha256": "9aca26456e4b61c85e58bc5cf2d67b99ca7fbe92c986563aad05a9afc7f43219",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.17/OneModelRouter-Setup-0.0.17-x64.exe",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-Setup-0.0.17-x64.exe"
+    },
+    "windows": {
+      "file": "OneModelRouter-Setup-0.0.17-x64.exe",
+      "arch": "x64",
+      "size": 84016588,
+      "sha256": "9aca26456e4b61c85e58bc5cf2d67b99ca7fbe92c986563aad05a9afc7f43219",
+      "url": "https://github.com/bothua111/OneModelRouter/releases/download/v0.0.17/OneModelRouter-Setup-0.0.17-x64.exe",
+      "giteeUrl": "https://gitee.com/laojiaogroup/OneModelRouter/releases/download/stable/OneModelRouter-Setup-0.0.17-x64.exe"
+    }
+  }
+}
